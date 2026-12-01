@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: burlywood;
+}
+
+h1 {
+  background-color: brown;
+}
+h1::before {
+  background-color: beige;
+  color: burlywood;
+  content: "Mario kart";
+  font-size: 19px;
+}
+
+ul li {
+  background-color: brown;
+  font-size: 25px;
+}
+ul li::after {
+  background-color: beige;
+  color: burlywood;
+  content: "⭐";
+  font-size: 25px;
+}
+
+ul li:nth-child(odd) {
+  background-color: aquamarine;
+}
+
+button {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 15px;
+  background-color: brown;
+}
+button:hover {
+  background-color: aqua;
+}
+
+ul li:first-child {
+  color: orange;
+}
+ul li:last-child {
+  color: blue;
+}
+.section-1 {
+  margin-top: 25px;
+  margin-left: 25px;
+}
+
+button:not() {
+  background-color: brown;
+}
